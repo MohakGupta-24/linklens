@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>LinkLens stopped this website</title>
+<link rel="stylesheet" href="warning.css">
+<script defer src="../../shared/browser-api.js"></script>
+<script defer src="../../shared/lang-util.js"></script>
+<script defer src="../../providers/provider-groups.js"></script>
+<script defer src="../../providers/proxy-builtins.js"></script>
+<script defer src="../../catalog/catalog-validator.js"></script>
+<script defer src="../../platform/protection-result.js"></script>
+<script defer src="../../providers/provider-catalog.js"></script>
+<script defer src="../../platform/message-bus.js"></script>
+<script defer src="../../linklens/realsite.js"></script>
+<script defer src="../../linklens/explain.js"></script>
+<script defer src="../../linklens/capture.js"></script>
+<script defer src="warning.js"></script>
+</head>
+<body>
+<header><img src="../../linklens/icons/48.png" alt=""> LinkLens</header>
+
+<main id="answer">
+  <h1 id="title" tabindex="-1">LinkLens stopped this website</h1>
+  <p id="wants" class="lead"></p>
+  <dl id="addresses">
+    <div class="bad"><dt>This page</dt><dd id="fakeAddress"></dd></div>
+    <div class="good" id="realRow" hidden><dt id="realName">The real website</dt><dd id="realAddress"></dd></div>
+  </dl>
+  <p id="hint" class="small">The bold part shows whose website it is.</p>
+  <div id="realArea" role="status"><p id="looking" class="looking"><i class="dot"></i> Looking for the real website…</p><button id="real" class="main" hidden></button><p id="noReal" hidden>We could not find the real website for this one.</p></div>
+  <div class="row"><button id="why">Show me why</button><button id="back">Go back</button></div>
+  <p id="by" class="small"></p>
+</main>
+
+<main id="reasons" hidden>
+  <section id="stage" aria-hidden="true">
+    <div id="bar"><span id="barHost"></span></div>
+    <div id="frame"><div id="view"><img id="shot" alt=""><div id="circle" hidden></div></div><p id="note"></p></div>
+    <p class="small" id="safe">This is only a picture. It cannot harm you.</p>
+  </section>
+  <section id="card">
+    <p id="count" class="small"></p>
+    <h1 id="see" tabindex="-1"></h1>
+    <h2>Why it is a trick</h2><p id="because"></p>
+    <h2>Remember</h2><p id="remember"></p>
+    <div class="row"><button id="next" class="main"></button><button id="previous">Back</button></div>
+  </section>
+</main>
+
+<main id="after" hidden>
+  <h1 id="afterTitle" tabindex="-1">You can close this page now</h1>
+  <p class="lead">If you did not type anything on it, there is nothing else to do.</p>
+  <button id="real2" class="main" hidden></button>
+  <div class="row"><button id="typed">I already typed something</button><button id="back2">Go back</button></div>
+  <button id="mistake" class="quiet">I think this website is fine</button>
+</main>
+
+<main id="help" hidden>
+  <h1 id="helpTitle" tabindex="-1">Do these things now</h1>
+  <ol>
+    <li><b>Card, bank or OTP?</b> Call your bank now. Use the number on the back of your card. Ask them to block the card or account.</li>
+    <li><b>Password?</b> Change it on the real website. Change it everywhere else you use it too.</li>
+    <li><b>Lost money in India?</b> Call <b>1930</b> as soon as you can, then report it at <b>cybercrime.gov.in</b>.</li>
+    <li><b>Tell someone you trust.</b> This happens to many people. It is not your fault.</li>
+  </ol>
+  <div class="row"><button id="report">Open cybercrime.gov.in</button><button id="helpBack">Back</button></div>
+</main>
+
+<main id="check" hidden>
+  <h1 id="checkTitle" tabindex="-1">Ask someone you trust first</h1>
+  <p class="lead">Security services reported this website. They are sometimes wrong, but not often.</p>
+  <p>Show this address to a family member or friend:</p>
+  <p class="plain" id="checkAddress"></p>
+  <div class="row"><button id="checkBack" class="main">Keep it blocked</button></div>
+  <button id="allow" class="quiet">We checked it together. Allow this website</button>
+</main>
+</body>
+</html>

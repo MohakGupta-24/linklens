@@ -1,0 +1,159 @@
+/*
+ * Osprey - a browser extension that protects you from malicious websites.
+ * Copyright (C) 2026 Osprey Project (https://github.com/OspreyProject)
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+/* --------------------------------------------------
+   General Styles
+-------------------------------------------------- */
+html, body {
+    margin: 0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-weight: 400;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.gray {
+    background-color: var(--bg);
+}
+
+/* --------------------------------------------------
+   Banner
+-------------------------------------------------- */
+.banner {
+    display: flex;
+    align-items: stretch;
+    background-color: var(--header-bg);
+    color: var(--text);
+    position: relative;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    width: 50px;
+    display: block;
+    object-fit: cover;
+    user-select: none;
+    -webkit-user-select: none;
+    flex-shrink: 0;
+}
+
+.banner-text-group {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.banner-heading {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.2;
+    padding: 8px 0;
+}
+
+.bannerText {
+    color: var(--text);
+    text-decoration: none;
+    pointer-events: auto;
+    text-shadow: var(--banner-text-shadow);
+}
+
+.bannerText:hover {
+    text-decoration: underline;
+}
+
+/* --------------------------------------------------
+   Alternate Section Text
+-------------------------------------------------- */
+.alternate {
+    color: var(--text);
+}
+
+/* --------------------------------------------------
+   Status View
+-------------------------------------------------- */
+.status-view {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 10px 50px;
+    width: 320px;
+    box-sizing: border-box;
+}
+
+.checkmark-placeholder {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: var(--surface-raised);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.checkmark-placeholder img {
+    width: 54px;
+    height: 54px;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.status-heading {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 0 0 8px;
+    text-align: center;
+}
+
+.provider-count {
+    font-size: 13px;
+    color: var(--text-label);
+    margin: 0 0 24px;
+    text-align: center;
+}
+
+.settings-button {
+    background-color: var(--accent);
+    color: var(--on-accent);
+    border: none;
+    border-radius: 5px;
+    padding: 8px 24px;
+    font-size: 14px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.settings-button:hover {
+    background-color: var(--accent-hover);
+}
+
+.settings-button:active {
+    background-color: var(--accent-active);
+}

@@ -1,0 +1,59 @@
+{
+  "short_name": "__MSG_extensionShortName__",
+  "name": "__MSG_extensionName__",
+  "manifest_version": 3,
+  "version": "3.0.0",
+  "description": "__MSG_extensionDescription__",
+  "default_locale": "en",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "linklens/icons/16.png",
+      "48": "linklens/icons/48.png",
+      "128": "linklens/icons/128.png"
+    },
+    "default_popup": "pages/popup/popup-page.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  },
+  "icons": {
+    "16": "linklens/icons/16.png",
+    "48": "linklens/icons/48.png",
+    "128": "linklens/icons/128.png"
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "https://api.osprey.ac/*",
+    "https://api.microlink.io/*",
+    "https://*.microlink.io/*",
+    "https://lookyloo.circl.lu/*"
+  ],
+  "incognito": "split",
+  "storage": {
+    "managed_schema": "policies.json"
+  },
+  "options_ui": {
+    "page": "pages/settings/settings-page.html",
+    "open_in_tab": true
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5R/aM/4cuwesoL5T7D+sD+8G+nKViWE2jh5ga/qmV5607C4DAs2RUAIi3s2c7kPFiSSzh705W0V2ZZmSw2VsdpxLq7OCHqspYwJNRHbQM4/lo+If7vQLCxZKk6rH1I62mhkT/H9yM5Vgt7Mixy4P1TZN56iWlL4GWkVw7r2sYynb2PPxVkeeRDZntNSn4oXLQa1D8TJI4pnLzkkItlBKkxLqM385gBK5iYdBW2Xwa0Sz9ZOcK4eKAoykL3GabZdadwqZmAqWNYsEiTKap7Q355H+Aqp8Jowh/WIi4CRyoNeaK/ZuT3AA1QzKWgLVtKtglYbMs4QD7HrHKtu3dnWtXQIDAQAB",
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "linklens/cover-page.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

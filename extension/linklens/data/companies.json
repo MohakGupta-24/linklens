@@ -1,0 +1,2000 @@
+[
+ {
+  "name": "State Bank of India",
+  "keywords": [
+   "sbi",
+   "onlinesbi",
+   "state bank of india",
+   "yonosbi"
+  ],
+  "domains": [
+   "sbi.bank.in",
+   "sbi.co.in",
+   "onlinesbi.sbi"
+  ],
+  "official": "https://sbi.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "HDFC Bank",
+  "keywords": [
+   "hdfc",
+   "hdfcbank"
+  ],
+  "domains": [
+   "hdfc.bank.in",
+   "hdfcbank.com"
+  ],
+  "official": "https://www.hdfc.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "ICICI Bank",
+  "keywords": [
+   "icici",
+   "icicibank"
+  ],
+  "domains": [
+   "icici.bank.in",
+   "icicibank.com"
+  ],
+  "official": "https://www.icici.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Axis Bank",
+  "keywords": [
+   "axisbank",
+   "axis bank"
+  ],
+  "domains": [
+   "axis.bank.in",
+   "axisbank.com"
+  ],
+  "official": "https://www.axis.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Kotak Mahindra Bank",
+  "keywords": [
+   "kotak",
+   "kotakbank"
+  ],
+  "domains": [
+   "kotak.bank.in",
+   "kotak.com"
+  ],
+  "official": "https://www.kotak.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Punjab National Bank",
+  "keywords": [
+   "pnb",
+   "pnbindia",
+   "punjab national bank"
+  ],
+  "domains": [
+   "pnb.bank.in",
+   "pnbindia.in"
+  ],
+  "official": "https://pnb.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Bank of Baroda",
+  "keywords": [
+   "bankofbaroda",
+   "bank of baroda"
+  ],
+  "domains": [
+   "bankofbaroda.bank.in",
+   "bankofbaroda.in"
+  ],
+  "official": "https://bankofbaroda.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Canara Bank",
+  "keywords": [
+   "canarabank",
+   "canara bank"
+  ],
+  "domains": [
+   "canarabank.bank.in",
+   "canarabank.com"
+  ],
+  "official": "https://www.canarabank.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Union Bank of India",
+  "keywords": [
+   "unionbankofindia",
+   "union bank of india"
+  ],
+  "domains": [
+   "unionbankofindia.bank.in",
+   "unionbankofindia.co.in"
+  ],
+  "official": "https://www.unionbankofindia.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Indian Bank",
+  "keywords": [
+   "indianbank"
+  ],
+  "domains": [
+   "indianbank.bank.in",
+   "indianbank.in"
+  ],
+  "official": "https://indianbank.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "IDFC FIRST Bank",
+  "keywords": [
+   "idfcfirst",
+   "idfcfirstbank",
+   "idfc first"
+  ],
+  "domains": [
+   "idfcfirst.bank.in",
+   "idfcfirstbank.com"
+  ],
+  "official": "https://www.idfcfirst.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "IndusInd Bank",
+  "keywords": [
+   "indusind"
+  ],
+  "domains": [
+   "indusind.bank.in",
+   "indusind.com"
+  ],
+  "official": "https://www.indusind.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Amazon",
+  "keywords": [
+   "amazon"
+  ],
+  "domains": [
+   "amazon.in",
+   "amazon.com"
+  ],
+  "official": "https://www.amazon.in/",
+  "kind": "shop"
+ },
+ {
+  "name": "Flipkart",
+  "keywords": [
+   "flipkart"
+  ],
+  "domains": [
+   "flipkart.com"
+  ],
+  "official": "https://www.flipkart.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "Myntra",
+  "keywords": [
+   "myntra"
+  ],
+  "domains": [
+   "myntra.com"
+  ],
+  "official": "https://www.myntra.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "Meesho",
+  "keywords": [
+   "meesho"
+  ],
+  "domains": [
+   "meesho.com"
+  ],
+  "official": "https://www.meesho.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "India Post",
+  "keywords": [
+   "indiapost",
+   "india post"
+  ],
+  "domains": [
+   "indiapost.gov.in"
+  ],
+  "official": "https://www.indiapost.gov.in/",
+  "kind": "service"
+ },
+ {
+  "name": "Aadhaar (UIDAI)",
+  "keywords": [
+   "uidai",
+   "aadhaar"
+  ],
+  "domains": [
+   "uidai.gov.in"
+  ],
+  "official": "https://uidai.gov.in/",
+  "kind": "service"
+ },
+ {
+  "name": "Income Tax Department",
+  "keywords": [
+   "incometax",
+   "income tax department",
+   "incometaxindia"
+  ],
+  "domains": [
+   "incometax.gov.in",
+   "incometaxindia.gov.in"
+  ],
+  "official": "https://www.incometax.gov.in/",
+  "kind": "service"
+ },
+ {
+  "name": "LIC",
+  "keywords": [
+   "licindia",
+   "life insurance corporation"
+  ],
+  "domains": [
+   "licindia.in"
+  ],
+  "official": "https://licindia.in/",
+  "kind": "service"
+ },
+ {
+  "name": "EPFO",
+  "keywords": [
+   "epfo",
+   "epfindia"
+  ],
+  "domains": [
+   "epfindia.gov.in",
+   "epfo.gov.in"
+  ],
+  "official": "https://www.epfo.gov.in/",
+  "kind": "service"
+ },
+ {
+  "name": "Paytm",
+  "keywords": [
+   "paytm"
+  ],
+  "domains": [
+   "paytm.com"
+  ],
+  "official": "https://paytm.com/",
+  "kind": "payment"
+ },
+ {
+  "name": "PhonePe",
+  "keywords": [
+   "phonepe"
+  ],
+  "domains": [
+   "phonepe.com"
+  ],
+  "official": "https://www.phonepe.com/",
+  "kind": "payment"
+ },
+ {
+  "name": "Netflix",
+  "keywords": [
+   "netflix"
+  ],
+  "domains": [
+   "netflix.com"
+  ],
+  "official": "https://www.netflix.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Blue Dart",
+  "keywords": [
+   "bluedart",
+   "blue dart"
+  ],
+  "domains": [
+   "bluedart.com"
+  ],
+  "official": "https://www.bluedart.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Google",
+  "keywords": [
+   "google",
+   "gmail"
+  ],
+  "domains": [
+   "google.com",
+   "gmail.com",
+   "google.co.in",
+   "youtube.com",
+   "withgoogle.com",
+   "googleblog.com"
+  ],
+  "official": "https://www.google.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Microsoft",
+  "keywords": [
+   "microsoft",
+   "office365",
+   "onedrive",
+   "sharepoint",
+   "outlook web app",
+   "microsoft 365",
+   "microsoftonline"
+  ],
+  "domains": [
+   "microsoft.com",
+   "live.com",
+   "office.com",
+   "outlook.com",
+   "microsoftonline.com",
+   "office365.com",
+   "sharepoint.com",
+   "windows.com",
+   "msn.com",
+   "skype.com"
+  ],
+  "official": "https://www.microsoft.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Outlook",
+  "keywords": [
+   "outlook"
+  ],
+  "domains": [
+   "outlook.com",
+   "outlook.live.com",
+   "microsoft.com"
+  ],
+  "official": "https://www.outlook.com/",
+  "kind": "service",
+  "common": true
+ },
+ {
+  "name": "Apple",
+  "keywords": [
+   "apple",
+   "icloud",
+   "apple id"
+  ],
+  "domains": [
+   "apple.com",
+   "icloud.com"
+  ],
+  "official": "https://www.apple.com/",
+  "kind": "service",
+  "common": true
+ },
+ {
+  "name": "Facebook",
+  "keywords": [
+   "facebook",
+   "meta business",
+   "meta for business"
+  ],
+  "domains": [
+   "facebook.com",
+   "fb.com",
+   "meta.com",
+   "messenger.com"
+  ],
+  "official": "https://www.facebook.com/",
+  "kind": "social"
+ },
+ {
+  "name": "Instagram",
+  "keywords": [
+   "instagram"
+  ],
+  "domains": [
+   "instagram.com"
+  ],
+  "official": "https://www.instagram.com/",
+  "kind": "social"
+ },
+ {
+  "name": "WhatsApp",
+  "keywords": [
+   "whatsapp"
+  ],
+  "domains": [
+   "whatsapp.com",
+   "wa.me",
+   "whatsapp.net"
+  ],
+  "official": "https://www.whatsapp.com/",
+  "kind": "social"
+ },
+ {
+  "name": "Telegram",
+  "keywords": [
+   "telegram"
+  ],
+  "domains": [
+   "telegram.org",
+   "t.me"
+  ],
+  "official": "https://telegram.org/",
+  "kind": "social"
+ },
+ {
+  "name": "LinkedIn",
+  "keywords": [
+   "linkedin"
+  ],
+  "domains": [
+   "linkedin.com"
+  ],
+  "official": "https://www.linkedin.com/",
+  "kind": "social"
+ },
+ {
+  "name": "X (Twitter)",
+  "keywords": [
+   "twitter"
+  ],
+  "domains": [
+   "x.com",
+   "twitter.com"
+  ],
+  "official": "https://x.com/",
+  "kind": "social"
+ },
+ {
+  "name": "TikTok",
+  "keywords": [
+   "tiktok"
+  ],
+  "domains": [
+   "tiktok.com"
+  ],
+  "official": "https://www.tiktok.com/",
+  "kind": "social"
+ },
+ {
+  "name": "Snapchat",
+  "keywords": [
+   "snapchat"
+  ],
+  "domains": [
+   "snapchat.com"
+  ],
+  "official": "https://www.snapchat.com/",
+  "kind": "social"
+ },
+ {
+  "name": "Discord",
+  "keywords": [
+   "discord"
+  ],
+  "domains": [
+   "discord.com",
+   "discord.gg"
+  ],
+  "official": "https://www.discord.com/",
+  "kind": "social",
+  "common": true
+ },
+ {
+  "name": "Yahoo",
+  "keywords": [
+   "yahoo"
+  ],
+  "domains": [
+   "yahoo.com",
+   "yahoo.co.jp"
+  ],
+  "official": "https://www.yahoo.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Adobe",
+  "keywords": [
+   "adobe",
+   "adobe acrobat",
+   "adobe document cloud"
+  ],
+  "domains": [
+   "adobe.com",
+   "acrobat.com"
+  ],
+  "official": "https://www.adobe.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Dropbox",
+  "keywords": [
+   "dropbox"
+  ],
+  "domains": [
+   "dropbox.com"
+  ],
+  "official": "https://www.dropbox.com/",
+  "kind": "service"
+ },
+ {
+  "name": "DocuSign",
+  "keywords": [
+   "docusign"
+  ],
+  "domains": [
+   "docusign.com",
+   "docusign.net"
+  ],
+  "official": "https://www.docusign.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Spotify",
+  "keywords": [
+   "spotify"
+  ],
+  "domains": [
+   "spotify.com"
+  ],
+  "official": "https://www.spotify.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Disney+",
+  "keywords": [
+   "disneyplus",
+   "disney+"
+  ],
+  "domains": [
+   "disneyplus.com",
+   "hotstar.com"
+  ],
+  "official": "https://www.disneyplus.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Steam",
+  "keywords": [
+   "steamcommunity",
+   "steampowered",
+   "steam community"
+  ],
+  "domains": [
+   "steamcommunity.com",
+   "steampowered.com"
+  ],
+  "official": "https://www.steamcommunity.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Roblox",
+  "keywords": [
+   "roblox"
+  ],
+  "domains": [
+   "roblox.com"
+  ],
+  "official": "https://www.roblox.com/",
+  "kind": "service"
+ },
+ {
+  "name": "PayPal",
+  "keywords": [
+   "paypal"
+  ],
+  "domains": [
+   "paypal.com",
+   "paypal.me"
+  ],
+  "official": "https://www.paypal.com/",
+  "kind": "payment"
+ },
+ {
+  "name": "Stripe",
+  "keywords": [
+   "stripe"
+  ],
+  "domains": [
+   "stripe.com"
+  ],
+  "official": "https://www.stripe.com/",
+  "kind": "payment",
+  "common": true
+ },
+ {
+  "name": "Razorpay",
+  "keywords": [
+   "razorpay"
+  ],
+  "domains": [
+   "razorpay.com"
+  ],
+  "official": "https://www.razorpay.com/",
+  "kind": "payment"
+ },
+ {
+  "name": "BHIM UPI",
+  "keywords": [
+   "bhimupi",
+   "bhim upi"
+  ],
+  "domains": [
+   "bhimupi.org.in",
+   "npci.org.in"
+  ],
+  "official": "https://bhimupi.org.in/",
+  "kind": "payment"
+ },
+ {
+  "name": "Google Pay",
+  "keywords": [
+   "google pay",
+   "gpay"
+  ],
+  "domains": [
+   "pay.google.com",
+   "google.com"
+  ],
+  "official": "https://pay.google.com/",
+  "kind": "payment"
+ },
+ {
+  "name": "Mobikwik",
+  "keywords": [
+   "mobikwik"
+  ],
+  "domains": [
+   "mobikwik.com"
+  ],
+  "official": "https://www.mobikwik.com/",
+  "kind": "payment"
+ },
+ {
+  "name": "CRED",
+  "keywords": [
+   "credclub"
+  ],
+  "domains": [
+   "cred.club"
+  ],
+  "official": "https://cred.club/",
+  "kind": "payment"
+ },
+ {
+  "name": "MetaMask",
+  "keywords": [
+   "metamask"
+  ],
+  "domains": [
+   "metamask.io",
+   "metamask.com"
+  ],
+  "official": "https://metamask.io/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Coinbase",
+  "keywords": [
+   "coinbase"
+  ],
+  "domains": [
+   "coinbase.com"
+  ],
+  "official": "https://www.coinbase.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Binance",
+  "keywords": [
+   "binance"
+  ],
+  "domains": [
+   "binance.com",
+   "binance.us"
+  ],
+  "official": "https://www.binance.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Trust Wallet",
+  "keywords": [
+   "trustwallet",
+   "trust wallet"
+  ],
+  "domains": [
+   "trustwallet.com"
+  ],
+  "official": "https://www.trustwallet.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Ledger",
+  "keywords": [
+   "ledger live",
+   "ledgerlive",
+   "ledger wallet"
+  ],
+  "domains": [
+   "ledger.com"
+  ],
+  "official": "https://www.ledger.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Trezor",
+  "keywords": [
+   "trezor"
+  ],
+  "domains": [
+   "trezor.io"
+  ],
+  "official": "https://www.trezor.io/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Kraken",
+  "keywords": [
+   "kraken"
+  ],
+  "domains": [
+   "kraken.com"
+  ],
+  "official": "https://www.kraken.com/",
+  "kind": "wallet",
+  "common": true
+ },
+ {
+  "name": "Phantom",
+  "keywords": [
+   "phantom wallet",
+   "phantomwallet"
+  ],
+  "domains": [
+   "phantom.com",
+   "phantom.app"
+  ],
+  "official": "https://www.phantom.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Uniswap",
+  "keywords": [
+   "uniswap"
+  ],
+  "domains": [
+   "uniswap.org"
+  ],
+  "official": "https://www.uniswap.org/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Exodus",
+  "keywords": [
+   "exodus wallet"
+  ],
+  "domains": [
+   "exodus.com"
+  ],
+  "official": "https://www.exodus.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "OKX",
+  "keywords": [
+   "okx"
+  ],
+  "domains": [
+   "okx.com"
+  ],
+  "official": "https://www.okx.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Crypto.com",
+  "keywords": [
+   "crypto.com"
+  ],
+  "domains": [
+   "crypto.com"
+  ],
+  "official": "https://www.crypto.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "WazirX",
+  "keywords": [
+   "wazirx"
+  ],
+  "domains": [
+   "wazirx.com"
+  ],
+  "official": "https://www.wazirx.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "CoinDCX",
+  "keywords": [
+   "coindcx"
+  ],
+  "domains": [
+   "coindcx.com"
+  ],
+  "official": "https://www.coindcx.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "eBay",
+  "keywords": [
+   "ebay"
+  ],
+  "domains": [
+   "ebay.com",
+   "ebay.in",
+   "ebay.co.uk"
+  ],
+  "official": "https://www.ebay.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "Walmart",
+  "keywords": [
+   "walmart"
+  ],
+  "domains": [
+   "walmart.com"
+  ],
+  "official": "https://www.walmart.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "AliExpress",
+  "keywords": [
+   "aliexpress"
+  ],
+  "domains": [
+   "aliexpress.com"
+  ],
+  "official": "https://www.aliexpress.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "Shopify",
+  "keywords": [
+   "shopify"
+  ],
+  "domains": [
+   "shopify.com"
+  ],
+  "official": "https://www.shopify.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "Mercado Libre",
+  "keywords": [
+   "mercadolibre",
+   "mercadolivre",
+   "mercadopago",
+   "mercado libre",
+   "mercado livre",
+   "mercado pago"
+  ],
+  "domains": [
+   "mercadolibre.com",
+   "mercadolivre.com.br",
+   "mercadopago.com"
+  ],
+  "official": "https://www.mercadolibre.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "Allegro",
+  "keywords": [
+   "allegro"
+  ],
+  "domains": [
+   "allegro.pl"
+  ],
+  "official": "https://www.allegro.pl/",
+  "kind": "shop",
+  "common": true
+ },
+ {
+  "name": "OLX",
+  "keywords": [
+   "olx"
+  ],
+  "domains": [
+   "olx.in",
+   "olx.com",
+   "olx.pl"
+  ],
+  "official": "https://www.olx.in/",
+  "kind": "shop"
+ },
+ {
+  "name": "JioMart",
+  "keywords": [
+   "jiomart"
+  ],
+  "domains": [
+   "jiomart.com"
+  ],
+  "official": "https://www.jiomart.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "BigBasket",
+  "keywords": [
+   "bigbasket"
+  ],
+  "domains": [
+   "bigbasket.com"
+  ],
+  "official": "https://www.bigbasket.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "Nykaa",
+  "keywords": [
+   "nykaa"
+  ],
+  "domains": [
+   "nykaa.com"
+  ],
+  "official": "https://www.nykaa.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "AJIO",
+  "keywords": [
+   "ajio"
+  ],
+  "domains": [
+   "ajio.com"
+  ],
+  "official": "https://www.ajio.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "Swiggy",
+  "keywords": [
+   "swiggy"
+  ],
+  "domains": [
+   "swiggy.com"
+  ],
+  "official": "https://www.swiggy.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "Zomato",
+  "keywords": [
+   "zomato"
+  ],
+  "domains": [
+   "zomato.com"
+  ],
+  "official": "https://www.zomato.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "DHL",
+  "keywords": [
+   "dhl"
+  ],
+  "domains": [
+   "dhl.com",
+   "dhl.de"
+  ],
+  "official": "https://www.dhl.com/",
+  "kind": "service"
+ },
+ {
+  "name": "FedEx",
+  "keywords": [
+   "fedex"
+  ],
+  "domains": [
+   "fedex.com"
+  ],
+  "official": "https://www.fedex.com/",
+  "kind": "service"
+ },
+ {
+  "name": "UPS",
+  "keywords": [
+   "ups delivery",
+   "united parcel service"
+  ],
+  "domains": [
+   "ups.com"
+  ],
+  "official": "https://www.ups.com/",
+  "kind": "service"
+ },
+ {
+  "name": "USPS",
+  "keywords": [
+   "usps",
+   "united states postal service"
+  ],
+  "domains": [
+   "usps.com"
+  ],
+  "official": "https://www.usps.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Royal Mail",
+  "keywords": [
+   "royalmail",
+   "royal mail"
+  ],
+  "domains": [
+   "royalmail.com"
+  ],
+  "official": "https://www.royalmail.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Evri",
+  "keywords": [
+   "evri"
+  ],
+  "domains": [
+   "evri.com"
+  ],
+  "official": "https://www.evri.com/",
+  "kind": "service"
+ },
+ {
+  "name": "DPD",
+  "keywords": [
+   "dpd"
+  ],
+  "domains": [
+   "dpd.com",
+   "dpd.co.uk"
+  ],
+  "official": "https://www.dpd.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Delhivery",
+  "keywords": [
+   "delhivery"
+  ],
+  "domains": [
+   "delhivery.com"
+  ],
+  "official": "https://www.delhivery.com/",
+  "kind": "service"
+ },
+ {
+  "name": "DTDC",
+  "keywords": [
+   "dtdc"
+  ],
+  "domains": [
+   "dtdc.in",
+   "dtdc.com"
+  ],
+  "official": "https://www.dtdc.in/",
+  "kind": "service"
+ },
+ {
+  "name": "Airtel",
+  "keywords": [
+   "airtel"
+  ],
+  "domains": [
+   "airtel.in",
+   "airtel.com"
+  ],
+  "official": "https://www.airtel.in/",
+  "kind": "service"
+ },
+ {
+  "name": "Jio",
+  "keywords": [
+   "reliancejio",
+   "myjio",
+   "reliance jio"
+  ],
+  "domains": [
+   "jio.com"
+  ],
+  "official": "https://www.jio.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Vi (Vodafone Idea)",
+  "keywords": [
+   "vodafoneidea",
+   "myvi",
+   "vodafone idea"
+  ],
+  "domains": [
+   "myvi.in"
+  ],
+  "official": "https://www.myvi.in/",
+  "kind": "service"
+ },
+ {
+  "name": "BSNL",
+  "keywords": [
+   "bsnl"
+  ],
+  "domains": [
+   "bsnl.co.in",
+   "bsnl.in"
+  ],
+  "official": "https://bsnl.co.in/",
+  "kind": "service"
+ },
+ {
+  "name": "AT&T",
+  "keywords": [
+   "at&t",
+   "attmail"
+  ],
+  "domains": [
+   "att.com",
+   "att.net"
+  ],
+  "official": "https://www.att.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Verizon",
+  "keywords": [
+   "verizon"
+  ],
+  "domains": [
+   "verizon.com"
+  ],
+  "official": "https://www.verizon.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Xfinity",
+  "keywords": [
+   "xfinity",
+   "comcast"
+  ],
+  "domains": [
+   "xfinity.com",
+   "comcast.com",
+   "comcast.net"
+  ],
+  "official": "https://www.xfinity.com/",
+  "kind": "service"
+ },
+ {
+  "name": "IRCTC",
+  "keywords": [
+   "irctc"
+  ],
+  "domains": [
+   "irctc.co.in",
+   "irctc.com"
+  ],
+  "official": "https://irctc.co.in/",
+  "kind": "service"
+ },
+ {
+  "name": "DigiLocker",
+  "keywords": [
+   "digilocker"
+  ],
+  "domains": [
+   "digilocker.gov.in"
+  ],
+  "official": "https://digilocker.gov.in/",
+  "kind": "service"
+ },
+ {
+  "name": "PM-KISAN",
+  "keywords": [
+   "pmkisan",
+   "pm-kisan",
+   "pm kisan"
+  ],
+  "domains": [
+   "pmkisan.gov.in"
+  ],
+  "official": "https://pmkisan.gov.in/",
+  "kind": "service"
+ },
+ {
+  "name": "Parivahan",
+  "keywords": [
+   "parivahan",
+   "e-challan",
+   "echallan"
+  ],
+  "domains": [
+   "parivahan.gov.in"
+  ],
+  "official": "https://parivahan.gov.in/",
+  "kind": "service"
+ },
+ {
+  "name": "FASTag (NHAI)",
+  "keywords": [
+   "fastag"
+  ],
+  "domains": [
+   "fastag.ihmcl.com",
+   "nhai.gov.in",
+   "npci.org.in"
+  ],
+  "official": "https://fastag.ihmcl.com/",
+  "kind": "service"
+ },
+ {
+  "name": "GST",
+  "keywords": [
+   "gst portal",
+   "gstportal"
+  ],
+  "domains": [
+   "gst.gov.in"
+  ],
+  "official": "https://gst.gov.in/",
+  "kind": "service"
+ },
+ {
+  "name": "Passport Seva",
+  "keywords": [
+   "passportindia",
+   "passport seva"
+  ],
+  "domains": [
+   "passportindia.gov.in"
+  ],
+  "official": "https://passportindia.gov.in/",
+  "kind": "service"
+ },
+ {
+  "name": "IRS",
+  "keywords": [
+   "irs.gov",
+   "internal revenue service"
+  ],
+  "domains": [
+   "irs.gov"
+  ],
+  "official": "https://www.irs.gov/",
+  "kind": "service"
+ },
+ {
+  "name": "Yes Bank",
+  "keywords": [
+   "yesbank",
+   "yes bank"
+  ],
+  "domains": [
+   "yes.bank.in",
+   "yesbank.in"
+  ],
+  "official": "https://yes.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Bank of India",
+  "keywords": [
+   "bankofindia",
+   "bank of india"
+  ],
+  "domains": [
+   "bankofindia.bank.in",
+   "bankofindia.co.in"
+  ],
+  "official": "https://bankofindia.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Central Bank of India",
+  "keywords": [
+   "centralbankofindia",
+   "central bank of india"
+  ],
+  "domains": [
+   "centralbankofindia.bank.in",
+   "centralbankofindia.co.in",
+   "centralbank.net.in",
+   "centralbank.bank.in"
+  ],
+  "official": "https://centralbankofindia.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Federal Bank",
+  "keywords": [
+   "federalbank",
+   "federal bank"
+  ],
+  "domains": [
+   "federal.bank.in",
+   "federalbank.co.in"
+  ],
+  "official": "https://federal.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "IDBI Bank",
+  "keywords": [
+   "idbi",
+   "idbibank"
+  ],
+  "domains": [
+   "idbi.bank.in",
+   "idbibank.in"
+  ],
+  "official": "https://idbi.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "RBL Bank",
+  "keywords": [
+   "rblbank",
+   "rbl bank"
+  ],
+  "domains": [
+   "rbl.bank.in",
+   "rblbank.com"
+  ],
+  "official": "https://rbl.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "AU Small Finance Bank",
+  "keywords": [
+   "aubank",
+   "au small finance"
+  ],
+  "domains": [
+   "au.bank.in",
+   "aubank.in"
+  ],
+  "official": "https://au.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Bandhan Bank",
+  "keywords": [
+   "bandhanbank",
+   "bandhan bank"
+  ],
+  "domains": [
+   "bandhan.bank.in",
+   "bandhanbank.com"
+  ],
+  "official": "https://bandhan.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Paytm Payments Bank",
+  "keywords": [
+   "paytmbank"
+  ],
+  "domains": [
+   "paytmbank.com",
+   "paytm.com",
+   "paytm.bank.in"
+  ],
+  "official": "https://www.paytm.bank.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "RBI",
+  "keywords": [
+   "reserve bank of india",
+   "reservebankofindia"
+  ],
+  "domains": [
+   "rbi.org.in"
+  ],
+  "official": "https://rbi.org.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Bajaj Finserv",
+  "keywords": [
+   "bajajfinserv",
+   "bajaj finserv",
+   "bajaj finance"
+  ],
+  "domains": [
+   "bajajfinserv.in"
+  ],
+  "official": "https://www.bajajfinserv.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "Zerodha",
+  "keywords": [
+   "zerodha"
+  ],
+  "domains": [
+   "zerodha.com"
+  ],
+  "official": "https://www.zerodha.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Groww",
+  "keywords": [
+   "groww"
+  ],
+  "domains": [
+   "groww.in"
+  ],
+  "official": "https://www.groww.in/",
+  "kind": "bank"
+ },
+ {
+  "name": "HSBC",
+  "keywords": [
+   "hsbc"
+  ],
+  "domains": [
+   "hsbc.com",
+   "hsbc.co.in",
+   "hsbc.co.uk"
+  ],
+  "official": "https://www.hsbc.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Standard Chartered",
+  "keywords": [
+   "standardchartered",
+   "standard chartered"
+  ],
+  "domains": [
+   "sc.com",
+   "standardchartered.com"
+  ],
+  "official": "https://www.sc.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Citibank",
+  "keywords": [
+   "citibank",
+   "citi bank"
+  ],
+  "domains": [
+   "citi.com",
+   "citibank.com",
+   "citibank.co.in"
+  ],
+  "official": "https://www.citi.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Chase",
+  "keywords": [
+   "chase bank",
+   "jpmorgan",
+   "chaseonline"
+  ],
+  "domains": [
+   "chase.com",
+   "jpmorgan.com"
+  ],
+  "official": "https://www.chase.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Bank of America",
+  "keywords": [
+   "bankofamerica",
+   "bank of america"
+  ],
+  "domains": [
+   "bankofamerica.com"
+  ],
+  "official": "https://www.bankofamerica.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Wells Fargo",
+  "keywords": [
+   "wellsfargo",
+   "wells fargo"
+  ],
+  "domains": [
+   "wellsfargo.com"
+  ],
+  "official": "https://www.wellsfargo.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Capital One",
+  "keywords": [
+   "capitalone",
+   "capital one"
+  ],
+  "domains": [
+   "capitalone.com"
+  ],
+  "official": "https://www.capitalone.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "American Express",
+  "keywords": [
+   "americanexpress",
+   "american express",
+   "amex"
+  ],
+  "domains": [
+   "americanexpress.com",
+   "amex.com",
+   "americanexpress.bank.in"
+  ],
+  "official": "https://www.americanexpress.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Barclays",
+  "keywords": [
+   "barclays"
+  ],
+  "domains": [
+   "barclays.co.uk",
+   "barclays.com"
+  ],
+  "official": "https://barclays.co.uk/",
+  "kind": "bank"
+ },
+ {
+  "name": "Lloyds Bank",
+  "keywords": [
+   "lloydsbank",
+   "lloyds bank"
+  ],
+  "domains": [
+   "lloydsbank.com"
+  ],
+  "official": "https://www.lloydsbank.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Santander",
+  "keywords": [
+   "santander"
+  ],
+  "domains": [
+   "santander.com",
+   "santander.co.uk",
+   "santander.com.br"
+  ],
+  "official": "https://www.santander.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "BBVA",
+  "keywords": [
+   "bbva"
+  ],
+  "domains": [
+   "bbva.com",
+   "bbva.es",
+   "bbva.mx"
+  ],
+  "official": "https://www.bbva.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "ING",
+  "keywords": [
+   "ing bank",
+   "ingbank",
+   "ing direct"
+  ],
+  "domains": [
+   "ing.com",
+   "ing.nl",
+   "ing.de"
+  ],
+  "official": "https://www.ing.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Revolut",
+  "keywords": [
+   "revolut"
+  ],
+  "domains": [
+   "revolut.com"
+  ],
+  "official": "https://www.revolut.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Wise",
+  "keywords": [
+   "wise transfer",
+   "transferwise"
+  ],
+  "domains": [
+   "wise.com"
+  ],
+  "official": "https://www.wise.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Credit Agricole",
+  "keywords": [
+   "creditagricole",
+   "credit agricole",
+   "crédit agricole"
+  ],
+  "domains": [
+   "credit-agricole.fr"
+  ],
+  "official": "https://www.credit-agricole.fr/",
+  "kind": "bank"
+ },
+ {
+  "name": "Orange",
+  "keywords": [
+   "orange bank",
+   "orange mail"
+  ],
+  "domains": [
+   "orange.fr",
+   "orange.com"
+  ],
+  "official": "https://www.orange.fr/",
+  "kind": "service",
+  "common": true
+ },
+ {
+  "name": "Booking.com",
+  "keywords": [
+   "booking.com"
+  ],
+  "domains": [
+   "booking.com"
+  ],
+  "official": "https://www.booking.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Airbnb",
+  "keywords": [
+   "airbnb"
+  ],
+  "domains": [
+   "airbnb.com",
+   "airbnb.co.in"
+  ],
+  "official": "https://www.airbnb.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Zoom",
+  "keywords": [
+   "zoom meeting",
+   "zoom video"
+  ],
+  "domains": [
+   "zoom.us",
+   "zoom.com"
+  ],
+  "official": "https://www.zoom.us/",
+  "kind": "service"
+ },
+ {
+  "name": "GitHub",
+  "keywords": [
+   "github"
+  ],
+  "domains": [
+   "github.com"
+  ],
+  "official": "https://www.github.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Cloudflare",
+  "keywords": [
+   "cloudflare"
+  ],
+  "domains": [
+   "cloudflare.com"
+  ],
+  "official": "https://www.cloudflare.com/",
+  "kind": "service",
+  "common": true
+ },
+ {
+  "name": "GoDaddy",
+  "keywords": [
+   "godaddy"
+  ],
+  "domains": [
+   "godaddy.com"
+  ],
+  "official": "https://www.godaddy.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Roundcube Webmail",
+  "keywords": [
+   "roundcube"
+  ],
+  "domains": [
+   "roundcube.net"
+  ],
+  "official": "https://www.roundcube.net/",
+  "kind": "service",
+  "common": true
+ },
+ {
+  "name": "cPanel",
+  "keywords": [
+   "cpanel"
+  ],
+  "domains": [
+   "cpanel.net"
+  ],
+  "official": "https://www.cpanel.net/",
+  "kind": "service",
+  "common": true
+ },
+ {
+  "name": "KuCoin",
+  "keywords": [
+   "kucoin"
+  ],
+  "domains": [
+   "kucoin.com"
+  ],
+  "official": "https://www.kucoin.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Blockchain.com",
+  "keywords": [
+   "blockchain.com",
+   "blockchain wallet",
+   "blockchain login"
+  ],
+  "domains": [
+   "blockchain.com",
+   "blockchain.info"
+  ],
+  "official": "https://www.blockchain.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Gemini (crypto)",
+  "keywords": [
+   "gemini exchange",
+   "gemini crypto",
+   "gemini login",
+   "gemini wallet"
+  ],
+  "domains": [
+   "gemini.com"
+  ],
+  "official": "https://www.gemini.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Bybit",
+  "keywords": [
+   "bybit"
+  ],
+  "domains": [
+   "bybit.com"
+  ],
+  "official": "https://www.bybit.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Bitget",
+  "keywords": [
+   "bitget"
+  ],
+  "domains": [
+   "bitget.com"
+  ],
+  "official": "https://www.bitget.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "MEXC",
+  "keywords": [
+   "mexc"
+  ],
+  "domains": [
+   "mexc.com"
+  ],
+  "official": "https://www.mexc.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Robinhood",
+  "keywords": [
+   "robinhood"
+  ],
+  "domains": [
+   "robinhood.com"
+  ],
+  "official": "https://www.robinhood.com/",
+  "kind": "wallet"
+ },
+ {
+  "name": "OpenSea",
+  "keywords": [
+   "opensea"
+  ],
+  "domains": [
+   "opensea.io"
+  ],
+  "official": "https://www.opensea.io/",
+  "kind": "wallet"
+ },
+ {
+  "name": "Shopee",
+  "keywords": [
+   "shopee"
+  ],
+  "domains": [
+   "shopee.com",
+   "shopee.co.id",
+   "shopee.com.br",
+   "shopee.in",
+   "shopee.sg",
+   "shopee.vn",
+   "shopee.co.th",
+   "shopee.ph",
+   "shopee.com.my",
+   "shopee.tw"
+  ],
+  "official": "https://www.shopee.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "Rakuten",
+  "keywords": [
+   "rakuten"
+  ],
+  "domains": [
+   "rakuten.com",
+   "rakuten.co.jp"
+  ],
+  "official": "https://www.rakuten.com/",
+  "kind": "shop"
+ },
+ {
+  "name": "CIBC",
+  "keywords": [
+   "cibc"
+  ],
+  "domains": [
+   "cibc.com"
+  ],
+  "official": "https://www.cibc.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "RBC Royal Bank",
+  "keywords": [
+   "rbc royal bank",
+   "rbcroyalbank"
+  ],
+  "domains": [
+   "rbcroyalbank.com",
+   "rbc.com",
+   "royalbank.com"
+  ],
+  "official": "https://www.rbcroyalbank.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Scotiabank",
+  "keywords": [
+   "scotiabank"
+  ],
+  "domains": [
+   "scotiabank.com"
+  ],
+  "official": "https://www.scotiabank.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "TD Bank",
+  "keywords": [
+   "td canada trust",
+   "tdcanadatrust",
+   "td bank"
+  ],
+  "domains": [
+   "td.com",
+   "tdbank.com"
+  ],
+  "official": "https://www.td.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "BMO",
+  "keywords": [
+   "bmo bank",
+   "bank of montreal"
+  ],
+  "domains": [
+   "bmo.com"
+  ],
+  "official": "https://www.bmo.com/",
+  "kind": "bank"
+ },
+ {
+  "name": "Commonwealth Bank",
+  "keywords": [
+   "commbank",
+   "commonwealth bank"
+  ],
+  "domains": [
+   "commbank.com.au"
+  ],
+  "official": "https://www.commbank.com.au/",
+  "kind": "bank"
+ },
+ {
+  "name": "NAB",
+  "keywords": [
+   "national australia bank"
+  ],
+  "domains": [
+   "nab.com.au"
+  ],
+  "official": "https://www.nab.com.au/",
+  "kind": "bank"
+ },
+ {
+  "name": "BellSouth",
+  "keywords": [
+   "bellsouth"
+  ],
+  "domains": [
+   "att.com",
+   "att.net",
+   "bellsouth.net"
+  ],
+  "official": "https://www.att.com/",
+  "kind": "service"
+ },
+ {
+  "name": "Trainline",
+  "keywords": [
+   "trainline"
+  ],
+  "domains": [
+   "thetrainline.com"
+  ],
+  "official": "https://www.thetrainline.com/",
+  "kind": "service"
+ }
+]

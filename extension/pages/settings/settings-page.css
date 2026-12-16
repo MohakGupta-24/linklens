@@ -1,0 +1,716 @@
+/*
+ * Osprey - a browser extension that protects you from malicious websites.
+ * Copyright (C) 2026 Osprey Project (https://github.com/OspreyProject)
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+/* --------------------------------------------------
+   General Styles
+-------------------------------------------------- */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-weight: 400;
+    background-color: var(--bg);
+    color: var(--text);
+    min-width: 480px;
+}
+
+@supports (zoom: 1.25) {
+    body {
+        zoom: 1.25;
+    }
+}
+
+@supports not (zoom: 1.25) {
+    body {
+        transform: scale(1.25);
+        transform-origin: top left;
+        width: 80%;
+    }
+}
+
+/* --------------------------------------------------
+   Banner
+-------------------------------------------------- */
+.banner {
+    display: flex;
+    align-items: stretch;
+    background-color: var(--header-bg);
+    color: var(--text);
+    position: relative;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    width: 50px;
+    display: block;
+    object-fit: cover;
+    user-select: none;
+    -webkit-user-select: none;
+    flex-shrink: 0;
+}
+
+.banner-text-group {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.banner-heading {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 8px 0;
+}
+
+.bannerText {
+    color: var(--text);
+    text-decoration: none;
+    text-shadow: var(--banner-text-shadow);
+    pointer-events: auto;
+}
+
+.bannerText:hover {
+    text-decoration: underline;
+}
+
+/* Theme toggle sits at the right edge of the banner, clear of the centered
+   title, which stays centered because it is absolutely positioned. */
+.banner .theme-toggle {
+    margin-left: auto;
+    align-self: center;
+    margin-right: 8px;
+    position: relative;
+    z-index: 1;
+}
+
+/* --------------------------------------------------
+   Main content
+-------------------------------------------------- */
+.settings-main {
+    padding: 16px 16px 8px;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-label);
+    margin: 0 0 10px 2px;
+}
+
+/* --------------------------------------------------
+   Provider list
+-------------------------------------------------- */
+.provider-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* --------------------------------------------------
+   Provider items
+-------------------------------------------------- */
+.provider-item {
+    background-color: var(--surface);
+    border-radius: 6px;
+    overflow: visible;
+}
+
+.expand-arrow {
+    font-size: 10px;
+    color: var(--text-faint);
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+    line-height: 1;
+    background: none;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    -webkit-appearance: none;
+    appearance: none;
+    cursor: pointer;
+}
+
+.provider-item.expanded .expand-arrow {
+    transform: rotate(180deg);
+}
+
+.provider-body {
+    display: none;
+    padding: 0 12px 14px;
+    border-top: 1px solid var(--border-subtle);
+}
+
+.provider-item.expanded .provider-body {
+    display: block;
+}
+
+.provider-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.provider-header:hover {
+    background-color: var(--surface-hover);
+}
+
+.provider-logo {
+    width: 18px;
+    height: 18px;
+    border-radius: 3px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.provider-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-bright);
+    flex: 1;
+}
+
+/* --------------------------------------------------
+   Badges and indicators
+-------------------------------------------------- */
+.provider-badge {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 2px 7px;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+
+.partner-badge {
+    position: relative;
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+    background-color: var(--partner-badge-bg);
+    border: 1px solid var(--partner-badge-border);
+    cursor: help;
+    outline: none;
+    font-size: 0;
+    line-height: 0;
+}
+
+.partner-badge::before {
+    content: "";
+    width: 11px;
+    height: 11px;
+    background-color: var(--partner-icon);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='black' d='M8 1.2l1.92 3.89 4.29.62-3.1 3.02.73 4.27L8 10.98 4.16 13l.73-4.27-3.1-3.02 4.29-.62L8 1.2z'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='black' d='M8 1.2l1.92 3.89 4.29.62-3.1 3.02.73 4.27L8 10.98 4.16 13l.73-4.27-3.1-3.02 4.29-.62L8 1.2z'/%3E%3C/svg%3E");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+}
+
+.proxy-badge {
+    position: relative;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--proxy-badge-bg);
+    border: 1px solid var(--proxy-badge-border);
+    cursor: help;
+    outline: none;
+}
+
+.proxy-badge::before {
+    content: "";
+    width: 11px;
+    height: 11px;
+    background-color: var(--proxy-icon);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='black' d='M8 1l5 2v4c0 3.55-2.29 6.78-5 8-2.71-1.22-5-4.45-5-8V3l5-2zm0 2.04L5 4.22V7c0 2.55 1.54 4.96 3 5.86 1.46-.9 3-3.31 3-5.86V4.22L8 3.04z'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='black' d='M8 1l5 2v4c0 3.55-2.29 6.78-5 8-2.71-1.22-5-4.45-5-8V3l5-2zm0 2.04L5 4.22V7c0 2.55 1.54 4.96 3 5.86 1.46-.9 3-3.31 3-5.86V4.22L8 3.04z'/%3E%3C/svg%3E");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+}
+
+.partner-badge::after,
+.proxy-badge::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    right: 50%;
+    bottom: calc(100% + 8px);
+    transform: translateX(50%);
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease;
+    font-size: 11px;
+    line-height: 1.25;
+    font-weight: 600;
+    color: var(--text-strong);
+    background-color: var(--tooltip-bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 5px 8px;
+    box-shadow: var(--shadow-tooltip);
+    z-index: 5;
+}
+
+.partner-badge:hover::after,
+.partner-badge:focus-visible::after,
+.proxy-badge:hover::after,
+.proxy-badge:focus-visible::after {
+    opacity: 1;
+}
+
+/* --------------------------------------------------
+   Provider body links
+-------------------------------------------------- */
+.api-key-link-text {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--text-muted);
+    cursor: pointer;
+    width: fit-content;
+    margin: 4px 0 8px 0;
+    text-decoration: none;
+}
+
+.api-key-link-text:hover,
+.api-key-link-text:focus-visible {
+    text-decoration: underline;
+}
+
+.api-key-link-text:focus-visible {
+    outline: none;
+}
+
+.provider-website-link {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--text-muted);
+    cursor: pointer;
+    width: fit-content;
+    margin: 12px 0 0 0;
+    text-decoration: none;
+}
+
+.provider-website-link:hover,
+.provider-website-link:focus-visible {
+    text-decoration: underline;
+}
+
+.provider-website-link:focus-visible {
+    outline: none;
+}
+
+/* --------------------------------------------------
+   Provider bypass row
+-------------------------------------------------- */
+
+.provider-bypass-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: fit-content;
+    margin: 10px 0 0 0;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.provider-bypass-row.disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.provider-bypass-checkbox {
+    width: 13px;
+    height: 13px;
+    margin: 0;
+    flex-shrink: 0;
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+.provider-bypass-row.disabled .provider-bypass-checkbox {
+    cursor: not-allowed;
+}
+
+.provider-bypass-label-text {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--text-muted);
+    line-height: 1.3;
+    margin: 0 0 2px 0;
+}
+
+.provider-toggle-wrap {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* --------------------------------------------------
+   Toggle switch
+-------------------------------------------------- */
+.toggle-switch {
+    display: inline-block;
+    width: 32px;
+    height: 17px;
+    background-size: 100% 100%;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.toggle-switch.on {
+    background-image: url(../../assets/misc/switch_on.avif);
+}
+
+.toggle-switch.off {
+    background-image: url(../../assets/misc/switch_off.avif);
+}
+
+.toggle-switch.disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+}
+
+/* --------------------------------------------------
+   Form fields
+-------------------------------------------------- */
+.field-group {
+    margin-top: 12px;
+    flex: 1;
+}
+
+.field-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text-muted-soft);
+    margin-bottom: 5px;
+}
+
+.field-input {
+    width: 100%;
+    background-color: var(--input-bg);
+    border: 1px solid var(--input-border);
+    border-radius: 4px;
+    color: var(--input-text-disabled);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 12px;
+    padding: 6px 8px;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+.field-input.field-enabled {
+    background-color: var(--input-bg-enabled);
+    border: 1px solid var(--input-border-enabled);
+    color: var(--text-strong);
+    cursor: text;
+    opacity: 1;
+}
+
+.field-input.field-enabled:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.field-input:disabled {
+    cursor: not-allowed;
+}
+
+/* --------------------------------------------------
+   Provider actions
+-------------------------------------------------- */
+.provider-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.action-btn {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 18px;
+    border-radius: 4px;
+    border: none;
+    cursor: not-allowed;
+    opacity: 0.4;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.action-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+}
+
+.apply-btn {
+    background-color: var(--accent);
+    color: var(--on-accent);
+    margin: 0 0 3px 0;
+}
+
+.apply-btn.is-valid {
+    cursor: pointer;
+    opacity: 1;
+}
+
+.apply-btn.is-valid:hover {
+    background-color: var(--accent-hover);
+}
+
+.apply-btn.is-valid:active {
+    background-color: var(--accent-active);
+}
+
+/* --------------------------------------------------
+   Toast notifications
+-------------------------------------------------- */
+.toast-container {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-end;
+    pointer-events: none;
+}
+
+.toast-notification {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px 16px;
+    border-radius: 6px;
+    box-shadow: var(--shadow-toast);
+    max-width: 320px;
+    word-break: break-word;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateX(24px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.toast-notification.toast-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.toast-notification.toast-success {
+    background-color: var(--toast-success-bg);
+    color: var(--toast-success-text);
+    border: 1px solid var(--toast-success-border);
+}
+
+.toast-notification.toast-error {
+    background-color: var(--toast-error-bg);
+    color: var(--toast-error-text);
+    border: 1px solid var(--toast-error-border);
+}
+
+/* --------------------------------------------------
+    Third-party provider apply button
+-------------------------------------------------- */
+.provider-item.third-party .third-party-apply-btn.is-changed {
+    cursor: pointer;
+    opacity: 1;
+}
+
+.provider-item.third-party .third-party-apply-btn.is-changed:hover {
+    background-color: var(--accent-hover);
+}
+
+.provider-item.third-party .third-party-apply-btn.is-changed:active {
+    background-color: var(--accent-active);
+}
+
+/* --------------------------------------------------
+   Password reveal wrapper
+-------------------------------------------------- */
+.password-field-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-field-wrap .field-input {
+    padding-right: 34px;
+}
+
+.password-reveal-btn {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    padding: 2px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.5;
+    transition: opacity 0.15s ease;
+    flex-shrink: 0;
+}
+
+.password-reveal-btn:hover {
+    opacity: 1;
+}
+
+.eye-icon {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background-color: var(--text-icon);
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+}
+
+.eye-icon.eye-closed {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z'/%3E%3C/svg%3E");
+}
+
+.eye-icon.eye-open {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 7c2.76 0 5 2.24 5 5 0 .65-.13 1.26-.36 1.83l2.92 2.92c1.51-1.26 2.7-2.89 3.43-4.75-1.73-4.39-6-7.5-11-7.5-1.4 0-2.74.25-3.98.7l2.16 2.16C10.74 7.13 11.35 7 12 7zM2 4.27l2.28 2.28.46.46A11.804 11.804 0 0 0 1 12c1.73 4.39 6 7.5 11 7.5 1.55 0 3.03-.3 4.38-.84l.42.42L19.73 22 21 20.73 3.27 3 2 4.27zM7.53 9.8l1.55 1.55c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3 .22 0 .44-.03.65-.08l1.55 1.55c-.67.33-1.41.53-2.2.53-2.76 0-5-2.24-5-5 0-.79.2-1.53.53-2.2zm4.31-.78 3.15 3.15.02-.16c0-1.66-1.34-3-3-3l-.17.01z'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 7c2.76 0 5 2.24 5 5 0 .65-.13 1.26-.36 1.83l2.92 2.92c1.51-1.26 2.7-2.89 3.43-4.75-1.73-4.39-6-7.5-11-7.5-1.4 0-2.74.25-3.98.7l2.16 2.16C10.74 7.13 11.35 7 12 7zM2 4.27l2.28 2.28.46.46A11.804 11.804 0 0 0 1 12c1.73 4.39 6 7.5 11 7.5 1.55 0 3.03-.3 4.38-.84l.42.42L19.73 22 21 20.73 3.27 3 2 4.27zM7.53 9.8l1.55 1.55c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3 .22 0 .44-.03.65-.08l1.55 1.55c-.67.33-1.41.53-2.2.53-2.76 0-5-2.24-5-5 0-.79.2-1.53.53-2.2zm4.31-.78 3.15 3.15.02-.16c0-1.66-1.34-3-3-3l-.17.01z'/%3E%3C/svg%3E");
+}
+
+/* --------------------------------------------------
+   Provider sections
+-------------------------------------------------- */
+.provider-section {
+    margin-bottom: 20px;
+}
+
+.provider-section,
+.providers-label {
+    margin: 0 0 10px 2px;
+}
+
+.provider-list-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* --------------------------------------------------
+   Footer buttons
+-------------------------------------------------- */
+.reset-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 2px 20px;
+    border-top: 1px solid var(--border-subtle);
+    margin-top: 4px;
+}
+
+.reset-footer-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.reset-btn {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.reset-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+}
+
+.reset-providers-btn {
+    background-color: var(--reset-btn-bg);
+    color: var(--reset-btn-text);
+    border: 1px solid var(--reset-btn-border);
+}
+
+.reset-providers-btn:not(:disabled):hover {
+    background-color: var(--reset-btn-hover-bg);
+    color: var(--reset-btn-hover-text);
+}
+
+.reset-all-btn {
+    background-color: var(--reset-all-bg);
+    color: var(--reset-all-text);
+    border: 1px solid var(--reset-all-border);
+}
+
+.reset-all-btn:not(:disabled):hover {
+    background-color: var(--reset-all-hover-bg);
+    color: var(--reset-all-hover-text);
+}

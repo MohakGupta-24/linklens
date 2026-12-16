@@ -1,0 +1,194 @@
+{
+  "extensionName": {
+    "message": "LinkLens"
+  },
+  "extensionShortName": {
+    "message": "LinkLens"
+  },
+  "extensionDescription": {
+    "message": "Stops fake websites, shows you why they are fake, and takes you to the real one. Detection by Osprey."
+  },
+  "logoAlt": {
+    "message": "LinkLens"
+  },
+  "warningProse": {
+    "message": "Harmful Website Blocked"
+  },
+  "warningTitle": {
+    "message": "Harmful website blocked"
+  },
+  "recommendation": {
+    "message": "LinkLens has stopped this website."
+  },
+  "urlLabel": {
+    "message": "URL: "
+  },
+  "reportedByLabel": {
+    "message": "Reported by: "
+  },
+  "reportedByOthers": {
+    "message": "(and ___ others)"
+  },
+  "reportedByAlso": {
+    "message": "Also reported by: "
+  },
+  "reasonLabel": {
+    "message": "Reason: "
+  },
+  "reportWebsite": {
+    "message": "Report this website as safe"
+  },
+  "allowWebsite": {
+    "message": "Add website to exclusions"
+  },
+  "backButton": {
+    "message": "Back to safety"
+  },
+  "continueButton": {
+    "message": "Continue anyway"
+  },
+  "websiteLink": {
+    "message": "Website"
+  },
+  "knownSafe": {
+    "message": "Known Safe"
+  },
+  "failed": {
+    "message": "Failed"
+  },
+  "waiting": {
+    "message": "Waiting"
+  },
+  "allowed": {
+    "message": "Allowed"
+  },
+  "phishing": {
+    "message": "Phishing"
+  },
+  "malicious": {
+    "message": "Malicious"
+  },
+  "suspicious": {
+    "message": "Suspicious"
+  },
+  "newlyRegistered": {
+    "message": "Newly Registered Domain"
+  },
+  "dynamicDns": {
+    "message": "Dynamic DNS Domain"
+  },
+  "clearAllowedWebsites": {
+    "message": "Clear all excluded websites"
+  },
+  "clearAllowedWebsitesMessage": {
+    "message": "All excluded websites have been cleared."
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "providersSection": {
+    "message": "Protection Providers"
+  },
+  "thirdPartySection": {
+    "message": "Third-Party Integrations"
+  },
+  "resetDefaultProviders": {
+    "message": "Reset Protection Providers"
+  },
+  "resetAll": {
+    "message": "Reset All"
+  },
+  "fieldLabelApiKey": {
+    "message": "API Key"
+  },
+  "bypassBlockingThreshold": {
+    "message": "Ignore blocking threshold"
+  },
+  "bypassBlockingThresholdTooltip": {
+    "message": "When enabled, any domain flagged by this provider will be immediately blocked, bypassing the two-provider threshold. This may increase false positives."
+  },
+  "blockNewlyRegistered": {
+    "message": "Block newly registered domains"
+  },
+  "blockNewlyRegisteredTooltip": {
+    "message": "When enabled, this provider blocks domains that were registered within the past 90 days. This may increase false positives."
+  },
+  "blockSuspicious": {
+    "message": "Block suspicious domains"
+  },
+  "blockSuspiciousTooltip": {
+    "message": "When enabled, this provider blocks domains it has flagged as suspicious, even if they haven't been confirmed as hosting malicious content. This may increase false positives."
+  },
+  "blockDynamicDns": {
+    "message": "Block dynamic DNS domains"
+  },
+  "blockDynamicDnsTooltip": {
+    "message": "When enabled, this provider blocks domains that use dynamic DNS services, which are sometimes abused by threat actors. This may increase false positives."
+  },
+  "applyButton": {
+    "message": "Apply"
+  },
+  "officialPartnerTitle": {
+    "message": "Official Partner"
+  },
+  "indicatorIpProtected": {
+    "message": "IP Address Protected"
+  },
+  "showApiKey": {
+    "message": "Show API key"
+  },
+  "hideApiKey": {
+    "message": "Hide API key"
+  },
+  "getApiKey": {
+    "message": "Get API Key"
+  },
+  "toastSaved": {
+    "message": "Saved."
+  },
+  "toastFailedToSave": {
+    "message": "Failed to save."
+  },
+  "toastDefaultProvidersRestored": {
+    "message": "Protection providers restored."
+  },
+  "toastAllSettingsRestored": {
+    "message": "All settings restored."
+  },
+  "toastSaveApiKeyFirst": {
+    "message": "Save a valid API key before enabling this integration."
+  },
+  "toastFailedToUpdateState": {
+    "message": "Failed to update provider state."
+  },
+  "statusHeadingSecure": {
+    "message": "Protection is on"
+  },
+  "statusHeadingNoProviders": {
+    "message": "No providers enabled"
+  },
+  "statusIconAltProtected": {
+    "message": "Protected"
+  },
+  "providersEnabledCount": {
+    "message": "___ of ___ providers enabled"
+  },
+  "openSettings": {
+    "message": "Open Settings"
+  },
+  "themeToggleLabel": {
+    "message": "Toggle light/dark mode"
+  },
+  "unknownOrigin": {
+    "message": "Unknown"
+  },
+  "urlUnavailable": {
+    "message": "Unavailable"
+  },
+  "providerLogoAlt": {
+    "message": "$1 Logo"
+  },
+  "providerNameFallback": {
+    "message": "Provider"
+  }
+}

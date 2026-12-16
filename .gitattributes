@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.avif binary
+*.woff2 binary
+unmask-gmail/** -text linguist-vendored
+extension/linklens/data/** linguist-vendored
