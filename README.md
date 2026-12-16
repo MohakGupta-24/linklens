@@ -9,7 +9,9 @@
 
 LinkLens is a Chrome extension for older and less technical people. When a fake website is stopped, it explains what is wrong in plain words, circles the warning signs on a picture of the page, and offers the real website.
 
-![The LinkLens warning, with the fake address above the real one](docs/1-answer.png)
+[![Demo: a fake website is stopped, explained and replaced by the real one](docs/demo.gif)](docs/demo.mp4)
+
+**[Watch the 37-second demo](docs/demo.mp4)**, with subtitles. It is made from LinkLens screenshots of three reported fake websites, and the loading time for pictures is cut.
 
 ## Why
 A red page full of technical words leaves people scared. They do not learn what went wrong, and they still cannot reach their bank. Blocking protects someone once. Understanding protects them next time.
@@ -22,11 +24,11 @@ A red page full of technical words leaves people scared. They do not learn what 
 - **Helps if it is too late**, with clear steps for people who have already typed something
 - **Warns about phishing emails** in Gmail, through the included Unmask extension
 
-| Show me why | I already typed something |
-|---|---|
-| ![A card number box circled on a picture of a fake page](docs/2-why.png) | ![Steps to take after typing on a fake page](docs/3-help.png) |
+| The answer | Show me why | I already typed something |
+|---|---|---|
+| ![The warning, with the fake address above the real one](docs/1-answer.png) | ![A card number box circled on a picture of a fake page](docs/2-why.png) | ![Steps to take after typing on a fake page](docs/3-help.png) |
 
-The fake pages in these pictures are our own harmless examples.
+The fake pages in these three pictures are our own harmless examples.
 
 ## Install
 There is no account, server or other program to set up. You need Chrome and the internet.

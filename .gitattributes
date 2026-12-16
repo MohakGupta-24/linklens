@@ -4,3 +4,5 @@
 *.woff2 binary
 unmask-gmail/** -text linguist-vendored
 extension/linklens/data/** linguist-vendored
+*.mp4 binary
+*.gif binary
